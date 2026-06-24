@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "932010615782",
+    "project_id": "shinkanzen-sushi",
+    "storage_bucket": "shinkanzen-sushi.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:932010615782:android:e27e7f2d117ee20cd3ec27",
+        "android_client_info": {
+          "package_name": "com.example.project_e"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2esmaBLIGCpQNwioedGRY7isIxatTByQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
